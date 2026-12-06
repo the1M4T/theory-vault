@@ -158,6 +158,16 @@
           "icon": "lucide-list",
           "title": "Outline"
         }
+      },
+      {
+        "id": "fa51e8ecf8958fd5",
+        "type": "leaf",
+        "state": {
+          "type": "review-queue-list-view",
+          "state": {},
+          "icon": "lucide-ghost",
+          "title": "review-queue-list-view"
+        }
       }
     ],
     "currentTab": 0
@@ -170,13 +180,15 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "96a20ba4b956cded",
+  "active": "fa51e8ecf8958fd5",
   "lastOpenFiles": [
-    "99_Meta/Templates/MOC_Template.md",
     "Hello world.md",
+    "99_Meta/Templates/MOC_Template.md",
     "99_Meta/Templates/Atom_Theory.md",
     "00_Inbox/Welcome.md",
     "preamble.sty"
