@@ -5,7 +5,6 @@ tags:
 created: <% tp.date.now("YYYY-MM-DD") %>
 ---
 
-# <% tp.file.title %>
 
 ## Wielki obrazek (*Big Picture*)
 Jakie jest jedno fundamentalne pytanie, na które odpowiada ta dziedzina?

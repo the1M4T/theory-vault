@@ -9,7 +9,6 @@ tags:
 created: <% tp.date.now("YYYY-MM-DD") %>
 ---
 
-# <% tp.file.title %>
 
 > [!abstract] Intuicja Feynmana (ELIF)
 > Jedno do trzech zdań bez żargonu. Co to pojęcie naprawdę robi? Jaka jest najprostsza analogia fizyczna, geometryczna lub obliczeniowa?
