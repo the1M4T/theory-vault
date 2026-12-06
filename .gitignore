@@ -5,3 +5,6 @@
 .DS_Store
 Thumbs.db
 .obsidian/plugins/copilot/data.json
+.obsidian-mobile/workspace.json
+.obsidian-mobile/workspace-mobile.json
+.obsidian-mobile/workspaces.json
