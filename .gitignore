@@ -8,3 +8,6 @@ Thumbs.db
 .obsidian-mobile/workspace.json
 .obsidian-mobile/workspace-mobile.json
 .obsidian-mobile/workspaces.json
+.obsidian/plugins/obsidian-git/obsidian_askpass.sh
+.copilot/
+.opencode/

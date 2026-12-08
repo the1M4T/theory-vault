@@ -1,6 +1,6 @@
 {
   "collapse-filter": true,
-  "search": "",
+  "search": "-path:copilot -path:99_Meta",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -8,35 +8,35 @@
   "collapse-color-groups": true,
   "colorGroups": [
     {
-      "query": "tag:#type/moc  ",
+      "query": "[type:moc]",
       "color": {
         "a": 1,
         "rgb": 14352619
       }
     },
     {
-      "query": "tag:#type/definition",
+      "query": "[type:definition]",
       "color": {
         "a": 1,
         "rgb": 57855
       }
     },
     {
-      "query": "tag:#type/theorem",
+      "query": "[type:theorem]",
       "color": {
         "a": 1,
         "rgb": 16768256
       }
     },
     {
-      "query": "tag:#type/intuition",
+      "query": "[type:intuition]",
       "color": {
         "a": 1,
         "rgb": 65280
       }
     },
     {
-      "query": "tag:#type/pitfall",
+      "query": "[type:pitfall]",
       "color": {
         "a": 1,
         "rgb": 16716032

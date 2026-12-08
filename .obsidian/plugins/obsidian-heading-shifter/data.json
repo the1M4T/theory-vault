@@ -1,6 +1,6 @@
 {
   "version": "1.10.0",
-  "limitHeadingFrom": 1,
+  "limitHeadingFrom": 0,
   "overrideTab": false,
   "styleToRemove": {
     "beginning": {
