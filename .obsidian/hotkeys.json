@@ -76,15 +76,6 @@
       "key": "ArrowLeft"
     }
   ],
-  "obsidian-heading-shifter:increase-heading": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "ArrowRight"
-    }
-  ],
   "number-headings-obsidian:number-headings": [
     {
       "modifiers": [
@@ -111,6 +102,33 @@
         "Shift"
       ],
       "key": "Z"
+    }
+  ],
+  "obsidian-excalidraw-plugin:save": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "S"
+    }
+  ],
+  "obsidian-heading-shifter:increase-heading-forced": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "PageDown"
+    }
+  ],
+  "obsidian-heading-shifter:increase-heading": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "ArrowRight"
     }
   ]
 }
