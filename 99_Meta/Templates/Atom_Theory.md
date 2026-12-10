@@ -1,49 +1,54 @@
 ---
 type: theorem
 status: draft
-domain: "[[MOC - Nazwa Dziedziny]]"
-aliases:
-  - "English Canonical Name"
-tags:
-  - type/theorem
+domain:
+  - "[[MOC - Domain Name]]"
 created: <% tp.date.now("YYYY-MM-DD") %>
 ---
 
 
-> [!abstract] Intuicja Feynmana (ELIF)
-> Jedno do trzech zdań bez żargonu. Co to pojęcie naprawdę robi? Jaka jest najprostsza analogia fizyczna, geometryczna lub obliczeniowa?
+> [!abstract] Feynman Intuition (ELIF)
+> 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
 
 ---
 
-## 1. Treść formalna (*Formal Statement*)
+## 1. Formal Statement
 
-> [!info] Twierdzenie / Definicja
-> Tutaj pełny, rygorystyczny zapis LaTeX ze wszystkimi kwantyfikatorami i założeniami.
+> [!info] Theorem / Definition
+> Full, rigorous LaTeX statement with all quantifiers and assumptions.
 
-**Pinnacle of the concept (Sedno):** Co jest kluczowym mechanizmem, który sprawia, że to działa?
-
----
-
-## 2. Topologia w grafie (*Graph Dependencies*)
-* **Wymaga (*Prerequisites*):**
-* **Prowadzi do (*Consequences*):**
-* **Uogólnia / Jest szczególnym przypadkiem:**
+**Core Mechanism:** What is the key idea that makes this work?
 
 ---
 
-## 3. Szkic dowodu (*Proof Sketch*)
-1. Krok 1:
-2. Krok 2:
-3. Krok 3:
+## 2. Graph Dependencies
+* **Prerequisites:**
+* **Consequences:**
+* **Generalizes / Special case of:**
 
 ---
 
-## 4. Haczyki i kontrprzykłady (*Professorial Traps & Edge Cases*)
+## 3. Derivation
 
-> [!warning] Uwaga na założenia!
-> Co się psuje, gdy uchylimy kluczowe założenie? Podaj najprostszy możliwy kontrprzykład.
+> [!example] Derivation
+> Step-by-step algebraic or physical derivation of the formula.
 
 ---
 
-## 5. Aktywna powtórka (*Active Recall*)
-Pytanie egzaminacyjne o sedno lub haczyk :: Zwięzła odpowiedź dla Spaced Repetition.
+## 4. Proof Sketch
+1. Step 1:
+2. Step 2:
+3. Step 3:
+
+---
+
+## 5. Traps & Edge Cases
+
+> [!warning] Watch the assumptions!
+> What breaks when a key assumption is dropped? Give the simplest counterexample.
+
+---
+
+## 6. Active Recall
+#flashcards
+Exam question about the core idea or edge case :: Concise answer for Spaced Repetition.

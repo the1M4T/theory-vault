@@ -1,20 +1,18 @@
 ---
 type: moc
-tags:
-  - type/moc
 created: <% tp.date.now("YYYY-MM-DD") %>
 ---
 
 
-## Wielki obrazek (*Big Picture*)
-Jakie jest jedno fundamentalne pytanie, na które odpowiada ta dziedzina?
+## Big Picture
+What is the one fundamental question this domain answers?
 
-## Główne filary i intuicje
+## Core Pillars & Intuitions
 *
 
-## Automatyczny indeks pojęć (*Dataview*)
+## Concept Index
 ```dataview
-TABLE type AS "Typ", status AS "Status", aliases AS "EN"
+TABLE type AS "Type", status AS "Status"
 FROM "20_Atoms"
 WHERE contains(domain, this.file.link)
 SORT type ASC, file.name ASC
