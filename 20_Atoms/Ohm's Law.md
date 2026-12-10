@@ -1,5 +1,5 @@
 ---
-type: theorem
+type: definition
 status: draft
 domain:
   - "[[MOC - Circuit Analysis]]"

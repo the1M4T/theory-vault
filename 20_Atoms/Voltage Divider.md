@@ -26,7 +26,7 @@ created: 2026-12-10
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:**
+* **Prerequisites:** [[Ohm's Law]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 
