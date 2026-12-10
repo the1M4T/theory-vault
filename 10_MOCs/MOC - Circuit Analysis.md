@@ -9,7 +9,9 @@ How does **the current** flow?
 
 ## Core Pillars & Intuitions
 #### Resistive Networks & Basics
+- [[Ohm's Law]]
 - [[Voltage Divider]]
+
 
 
 
