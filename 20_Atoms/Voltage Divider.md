@@ -35,7 +35,10 @@ created: 2026-12-10
 ## 3. Derivation
 
 > [!example] Derivation
-> Step-by-step algebraic or physical derivation of the formula.
+> 
+> $$
+> 1. 
+> $$
 
 ---
 
