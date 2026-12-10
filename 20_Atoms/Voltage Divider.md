@@ -8,7 +8,8 @@ created: 2026-12-10
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
+> It tells us how much voltage drops across two given resistors in series. 
+> It's the original voltage multiplicated by ratio of our primary resistance to the sum of both. 
 
 ---
 

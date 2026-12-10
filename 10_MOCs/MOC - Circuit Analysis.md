@@ -5,7 +5,7 @@ created: 2026-12-10
 
 
 ## Big Picture
-How does the **current** flow?
+How does **the current** flow?
 
 ## Core Pillars & Intuitions
 #### Resistive Networks & Basics
