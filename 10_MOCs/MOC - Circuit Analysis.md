@@ -1,0 +1,22 @@
+---
+type: moc
+created: 2026-12-10
+---
+
+
+## Big Picture
+How does the **current** flow?
+
+## Core Pillars & Intuitions
+#### Resistive Networks & Basics
+- [[Voltage Divider]]
+
+
+
+## Concept Index
+```dataview
+TABLE type AS "Type", status AS "Status"
+FROM "20_Atoms"
+WHERE contains(domain, this.file.link)
+SORT type ASC, file.name ASC
+```
