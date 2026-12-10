@@ -9,16 +9,19 @@ created: 2026-12-10
 
 > [!abstract] Feynman Intuition (ELIF)
 > It tells us how much voltage drops across two given resistors in series. 
-> It's the original voltage multiplicated by ratio of our primary resistance to the sum of both. 
+
 
 ---
 
 ## 1. Formal Statement
 
 > [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> 
+> $$
+> V_{out} = V_{in} * \frac{R_{2}}{R_{1}+R_{2}}
+> $$
 
-**Core Mechanism:** What is the key idea that makes this work?
+**Core Mechanism:** It's the original voltage multiplicated by ratio of our primary resistance to the sum of both. 
 
 ---
 

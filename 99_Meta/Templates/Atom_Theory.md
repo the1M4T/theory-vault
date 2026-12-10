@@ -28,20 +28,27 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 
 ---
 
-## 3. Proof Sketch
+## 3. Derivation
+
+> [!example] Derivation
+> Step-by-step algebraic or physical derivation of the formula.
+
+---
+
+## 4. Proof Sketch
 1. Step 1:
 2. Step 2:
 3. Step 3:
 
 ---
 
-## 4. Traps & Edge Cases
+## 5. Traps & Edge Cases
 
 > [!warning] Watch the assumptions!
 > What breaks when a key assumption is dropped? Give the simplest counterexample.
 
 ---
 
-## 5. Active Recall
+## 6. Active Recall
 #flashcards
 Exam question about the core idea or edge case :: Concise answer for Spaced Repetition.
