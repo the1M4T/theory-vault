@@ -10,8 +10,9 @@ How does **the current** flow?
 ## Core Pillars & Intuitions
 #### Resistive Networks & Basics
 - [[Ohm's Law]]
+- [[Kirchoff's Voltage Law (KVL)]]
 - [[Voltage Divider]]
-
+#### Time-Domain Transients 
 
 
 

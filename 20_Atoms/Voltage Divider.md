@@ -1,6 +1,6 @@
 ---
 type: theorem
-status: draft
+status: complete
 domain:
   - "[[MOC - Circuit Analysis]]"
 created: 2026-12-10
@@ -27,8 +27,6 @@ created: 2026-12-10
 
 ## 2. Graph Dependencies
 * **Prerequisites:** [[Ohm's Law]]
-* **Consequences:**
-* **Generalizes / Special case of:**
 
 ---
 
