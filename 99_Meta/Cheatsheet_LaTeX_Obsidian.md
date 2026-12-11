@@ -22,3 +22,8 @@
 - **Doesn't equal sign**
 1. \neq
 
+- **Fractions**
+1. Auto-fraction (/) - numerator first, then /
+2. Empty fraction - first //
+3. Partial derivatives - ddt = ${}\frac{d}{dt}{}$
+

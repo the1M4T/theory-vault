@@ -36,13 +36,25 @@ created: 2026-12-11
 ## 2. Graph Dependencies
 * **Prerequisites:** [[Ohm's Law]]
 * **Consequences:**
-* **GFull, rigorous LaTeX statement with all quantifiers and assumptions.eneralizes / Special case of:**
 
 ---
 
 ## 3. Derivation
 
-> [!example] Derivation
+> [!example] RC Circuit 
+> 1. Apply KVL:
+> $$
+> v_{L}(t) + v_{R}(t)=0 \tag{1}
+> $$
+> 2. Substitute the element constitutive relations 
+> $$
+> 
+> $$
+
+> [!example] RL Circuit
+> Step-by-step algebraic or physical derivation of the formula.
+
+> [!example] Dimensional Analysis
 > Step-by-step algebraic or physical derivation of the formula.
 
 ---
