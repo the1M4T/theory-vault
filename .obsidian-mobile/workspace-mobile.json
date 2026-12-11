@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hello world.md",
+                "file": "20_Atoms/Kirchoff's Voltage Law (KVL).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hello world"
+              "title": "Kirchoff's Voltage Law (KVL)"
             }
           }
         ]
@@ -117,7 +117,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Hello world.md",
+            "file": "20_Atoms/Continuity Laws.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -185,17 +185,43 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "fa51e8ecf8958fd5",
+  "active": "96a20ba4b956cded",
   "lastOpenFiles": [
+    "20_Atoms/Ohm's Law.md",
+    "20_Atoms/Kirchoff's Voltage Law (KVL).md",
+    "20_Atoms/Continuity Laws.md",
+    "20_Atoms/Voltage Divider.md",
+    "10_MOCs/MOC - Circuit Analysis.md",
+    "00_Inbox/MOC - Domain Name.md",
+    "99_Meta/Atom_Types.md",
+    "20_Atoms/First-Order RC Transient Response.md",
+    "20_Atoms/Time Constant.md",
+    "20_Atoms/DC Steady-State Behavior.md",
     "Hello world.md",
+    "99_Meta/Cheatsheet_LaTeX_Obsidian.md",
+    "copilot/skills/json-canvas/references/EXAMPLES.md",
+    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
+    "copilot/skills/obsidian-bases/references/EXAMPLES.md",
+    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
+    "copilot/skills/obsidian-markdown/references/CALLOUTS.md",
+    "copilot/skills/obsidian-markdown/references/EMBEDS.md",
+    "copilot/skills/json-canvas/LICENSE",
+    "copilot/skills/json-canvas/SKILL.md",
+    "copilot/skills/json-canvas/references",
+    "copilot/skills/obsidian-bases/LICENSE",
+    "copilot/skills/obsidian-bases/SKILL.md",
+    "copilot/skills/obsidian-bases/references",
+    "copilot/skills/obsidian-markdown/LICENSE",
+    "copilot/skills/obsidian-markdown/SKILL.md",
+    "copilot/skills/obsidian-markdown/references",
+    "copilot/skills/json-canvas",
+    "copilot/skills/obsidian-bases",
+    "copilot/skills/obsidian-markdown",
+    "copilot/skills",
     "copilot/copilot-custom-prompts/Graph Linker.md",
     "copilot/copilot-custom-prompts/Edge Case Hunter.md",
     "copilot/copilot-custom-prompts/Feynman Stress-Test.md",
-    "copilot/copilot-custom-prompts",
-    "copilot",
     "99_Meta/Templates/MOC_Template.md",
-    "99_Meta/Templates/Atom_Theory.md",
-    "00_Inbox/Welcome.md",
-    "preamble.sty"
+    "99_Meta/Templates/Atom_Theory.md"
   ]
 }
