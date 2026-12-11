@@ -16,4 +16,9 @@
 - **Multiplication**
 1. \cdot
 
+- **Sum sign**
+1. \sum_{bottom}^{top}
+
+- **Doesn't equal sign**
+1. \neq
 
