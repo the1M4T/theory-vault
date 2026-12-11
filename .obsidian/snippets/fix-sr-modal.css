@@ -1,0 +1,5 @@
+/* Hide Spaced Repetition's duplicate close button while preserving toolbar spacing for Obsidian's native X */
+#sr-modal-view .sr-modal-close-button {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}

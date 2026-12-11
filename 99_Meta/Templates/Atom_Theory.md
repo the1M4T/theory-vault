@@ -50,5 +50,5 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 ---
 
 ## 6. Active Recall
-#flashcards
-Exam question about the core idea or edge case :: Concise answer for Spaced Repetition.
+#flashcards/domain
+<!-- Add cards using: Question :: Answer -->

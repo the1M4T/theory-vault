@@ -1,5 +1,5 @@
 ---
-type: theorem
+type: law
 status: draft
 domain:
   - "[[MOC - Circuit Analysis]]"
@@ -50,5 +50,4 @@ created: 2026-12-10
 ---
 
 ## 6. Active Recall
-#flashcards
-Exam question about the core idea or edge case :: Concise answer for Spaced Repetition.
+#flashcards/circuits
