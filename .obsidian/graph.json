@@ -11,35 +11,49 @@
       "query": "[type:moc]",
       "color": {
         "a": 1,
-        "rgb": 14352619
+        "rgb": 11833087
       }
     },
     {
       "query": "[type:definition]",
       "color": {
         "a": 1,
-        "rgb": 57855
+        "rgb": 6402031
+      }
+    },
+    {
+      "query": "[type:law]",
+      "color": {
+        "a": 1,
+        "rgb": 15755882
       }
     },
     {
       "query": "[type:theorem]",
       "color": {
         "a": 1,
-        "rgb": 16768256
+        "rgb": 16106818
       }
     },
     {
-      "query": "[type:intuition]",
+      "query": "[type:model]",
       "color": {
         "a": 1,
-        "rgb": 65280
+        "rgb": 4114882
       }
     },
     {
-      "query": "[type:pitfall]",
+      "query": "[type:method]",
       "color": {
         "a": 1,
-        "rgb": 16716032
+        "rgb": 6280077
+      }
+    },
+    {
+      "query": "[type:phenomenon]",
+      "color": {
+        "a": 1,
+        "rgb": 16093762
       }
     }
   ],

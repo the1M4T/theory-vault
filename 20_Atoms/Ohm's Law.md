@@ -1,5 +1,5 @@
 ---
-type: definition
+type: law
 status: draft
 domain:
   - "[[MOC - Circuit Analysis]]"
