@@ -1,4 +1,5 @@
-### **1. Core Syntax**
+### 1. Core Syntax
+
 - **Inline Math** 
 	1. Latex: between dollar signs
 	2. Latex Suite: m k 
@@ -6,5 +7,13 @@
 	1. Latex: between double dollar signs
 	2. Latex Suite: d m 
 
+- **Spacing** 
+	1. \quad and \qquad
 
-- 
+- **Number tags**
+	1. \tag{1}
+	
+- **Multiplication**
+1. \cdot
+
+

@@ -18,7 +18,7 @@ created: 2026-12-10
 > [!info] Theorem / Definition
 > 
 > $$
-> V_{out} = V_{in} * \frac{R_{2}}{R_{1}+R_{2}}
+> V_{out} = V_{in} \cdot \frac{R_{2}}{R_{1}+R_{2}}
 > $$
 
 **Core Mechanism:** It's the original voltage multiplicated by ratio of our primary resistance to the sum of both. 
@@ -37,22 +37,31 @@ created: 2026-12-10
 > [!example] Derivation
 > 
 > $$
-> 1. 
+> I = \frac{V_{in}}{R_{1}+R_{2}} \tag{1}
+> $$
+> 
+> $$
+> V_{out} = I \cdot R_{2} \tag{2}
+> $$
+> 
+> 
+> $$
+> V_{out} = \frac{V_{in} \cdot R_{2}}{R_{1}+R_{2}} = V_{in} \cdot \frac{R_{2}}{R_{1}+R_{2}} \tag{3}
 > $$
 
 ---
 
 ## 4. Proof Sketch
-1. Step 1:
-2. Step 2:
-3. Step 3:
+1. Step 1: Ohm's Law for current
+2. Step 2: Ohm's Law for the voltage of interest
+3. Step 3: Substitute the expression for the current
 
 ---
 
 ## 5. Traps & Edge Cases
 
 > [!warning] Watch the assumptions!
-> What breaks when a key assumption is dropped? Give the simplest counterexample.
+> It works only for resistors in series, not parallel. But it works for multiple in-series resistors, not just two. 
 
 ---
 
