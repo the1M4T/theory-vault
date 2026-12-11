@@ -57,13 +57,13 @@
       }
     }
   ],
-  "collapse-display": true,
+  "collapse-display": false,
   "showArrow": true,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1.44770664310386,
-  "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
+  "nodeSizeMultiplier": 1.29223230781589,
+  "lineSizeMultiplier": 1.529183066913,
+  "collapse-forces": false,
+  "centerStrength": 0.316491284440517,
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,

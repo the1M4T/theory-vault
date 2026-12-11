@@ -25,5 +25,5 @@
 - **Fractions**
 1. Auto-fraction (/) - numerator first, then /
 2. Empty fraction - first //
-3. Partial derivatives - ddt = ${}\frac{d}{dt}{}$
+3. Time derivative - ddt = ${}\frac{d}{dt}{}$
 

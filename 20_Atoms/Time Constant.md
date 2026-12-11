@@ -12,7 +12,7 @@ created: 2026-12-11
 
 ---
 
-## 1. Formal Statement
+## 1. Formal Statement 
 
 > [!info] Definition
 > 
@@ -33,7 +33,7 @@ created: 2026-12-11
 
 ---
 
-## 2. Graph Dependencies
+## 2. Graph Dependencies 
 * **Prerequisites:** [[Ohm's Law]]
 * **Consequences:**
 
@@ -41,20 +41,24 @@ created: 2026-12-11
 
 ## 3. Derivation
 
-> [!example] RC Circuit 
+> [!example] 1 - RC Circuit 
 > 1. Apply KVL:
 > $$
-> v_{L}(t) + v_{R}(t)=0 \tag{1}
+> v_{L}(t) + v_{R}(t)=0
 > $$
-> 2. Substitute the element constitutive relations 
+> 2. Substitute the element constitutive relations:
 > $$
-> 
+> L\frac{di_{L}(t)}{dt} + Ri_{L}(t) = 0
+> $$
+> 3. Separate variables and integrate: 
+> $$
+> \frac{dv_{C}}{v_{C}} = -\frac{1}{RC}dt 
 > $$
 
-> [!example] RL Circuit
+> [!example] 2 - RL Circuit
 > Step-by-step algebraic or physical derivation of the formula.
 
-> [!example] Dimensional Analysis
+> [!example] 3 - Dimensional Analysis
 > Step-by-step algebraic or physical derivation of the formula.
 
 ---
