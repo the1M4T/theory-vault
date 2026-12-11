@@ -29,7 +29,7 @@ created: 2026-12-10
 > [!warning] Watch the assumptions!
 >1. It's true just for linear conductors.
 > ${}R = \frac{V}{I}{}$ still holds true, but resistance can change due to temperature change (Joule effect), very high frequencies, nano-scale, superconductivity, etc.
-> 2. Passive Sign Convention: if the current leaves through the ${}+{}$ terminal, Voltage is negative. Negative voltage and negative current give us positive power (usage)
+> 2. Passive Sign Convention: if the current leaves through the ${}+{}$ terminal, Voltage is negative. 
 
 ---
 
