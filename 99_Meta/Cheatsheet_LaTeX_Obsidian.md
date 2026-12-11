@@ -27,3 +27,8 @@
 2. Empty fraction - first //
 3. Time derivative - ddt = ${}\frac{d}{dt}{}$
 
+- **Implication signs**
+1. Implies: =>
+2. Implied by:=<
+3. If and only if: \iff
+

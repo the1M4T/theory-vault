@@ -52,7 +52,11 @@ created: 2026-12-11
 > $$
 > 3. Separate variables and integrate: 
 > $$
-> \frac{dv_{C}}{v_{C}} = -\frac{1}{RC}dt 
+> \frac{dv_{C}}{v_{C}} = -\frac{1}{RC}dt \implies \ln|v_{C}(t)| = - \frac{t}{RC}+K
+> $$
+> 4. Exponentiate both sides (using initial condition ${}v_{C}(0)=V_{0}{}$)
+> $$
+> v_{C}(t) = V_{0} e^{-\frac{t}{RC}} = V_{0}e^{-\frac{t}{\tau}}
 > $$
 
 > [!example] 2 - RL Circuit
