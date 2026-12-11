@@ -185,10 +185,14 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "96a20ba4b956cded",
+  "active": "de1bca9b30c3ffb0",
   "lastOpenFiles": [
-    "20_Atoms/Ohm's Law.md",
+    "99_Meta/README.md",
+    "20_Atoms/Kirchoff's Current Law (KCL).md",
+    "README.md",
+    "20_Atoms/Electrical Power.md",
     "20_Atoms/Kirchoff's Voltage Law (KVL).md",
+    "20_Atoms/Ohm's Law.md",
     "20_Atoms/Continuity Laws.md",
     "20_Atoms/Voltage Divider.md",
     "10_MOCs/MOC - Circuit Analysis.md",
@@ -218,10 +222,6 @@
     "copilot/skills/obsidian-bases",
     "copilot/skills/obsidian-markdown",
     "copilot/skills",
-    "copilot/copilot-custom-prompts/Graph Linker.md",
-    "copilot/copilot-custom-prompts/Edge Case Hunter.md",
-    "copilot/copilot-custom-prompts/Feynman Stress-Test.md",
-    "99_Meta/Templates/MOC_Template.md",
-    "99_Meta/Templates/Atom_Theory.md"
+    "copilot/copilot-custom-prompts/Graph Linker.md"
   ]
 }
