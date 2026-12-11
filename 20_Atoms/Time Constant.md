@@ -8,23 +8,35 @@ created: 2026-12-11
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
+> 
 
 ---
 
 ## 1. Formal Statement
 
-> [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> [!info] Definition
+> 
+> $$
+> \tau = {R}{C} \tag{1}
+> $$
+> 
+> $$
+> \tau = \frac{L}{R} \tag{2}
+> $$
+> 
+> $$
+> \text{Unit: seconds [s]} \tag{3} {}
+> $$
 
-**Core Mechanism:** What is the key idea that makes this work?
+
+**Core Mechanism:** Self-regulating negative feedback between stored energy and energy dissipation.
 
 ---
 
 ## 2. Graph Dependencies
 * **Prerequisites:** [[Ohm's Law]]
 * **Consequences:**
-* **Generalizes / Special case of:**
+* **GFull, rigorous LaTeX statement with all quantifiers and assumptions.eneralizes / Special case of:**
 
 ---
 

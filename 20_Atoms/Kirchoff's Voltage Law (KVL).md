@@ -8,7 +8,7 @@ created: 2026-12-11
 
 
 > [!abstract] Feynman Intuition (ELIF)
->A charge returning to its starting point in a circuit has the same electric potential energy it began with. 
+>A charge returning to its starting point in a circuit has the same **electric potential energy** it began with. 
 
 ---
 
@@ -35,5 +35,7 @@ created: 2026-12-11
 ---
 
 ## 3. Active Recall
-#flashcards/domain
-<!-- Add cards using: Question :: Answer -->
+#flashcards/circuits
+What physical principle underlies KVL, and when does KVL break down? :: Conservation of energy (conservative electric field, $\oint \mathbf{E} \cdot d\mathbf{l} = 0$). It breaks down when time-varying magnetic flux threads the loop ($\frac{d\Phi_B}{dt} \neq 0$, Faraday's Law) or when circuit dimensions are comparable to the signal wavelength (high frequency / radiating structures).
+
+Does KVL still hold in circuits with nonlinear elements (diodes, transistors) or capacitors and inductors? :: Yes — KVL depends only on loop topology and the lumped-element (conservative-field) assumption, not on the elements' $i$–$v$ laws.

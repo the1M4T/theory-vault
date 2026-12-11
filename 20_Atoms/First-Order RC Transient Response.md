@@ -22,7 +22,7 @@ created: 2026-12-11
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:** [[Ohm's Law]] [[Kirchoff's Voltage Law (KVL)]] [[Continuity Laws]] [[DC Steady-State Behavior]] [[Time Constant]]
+* **Prerequisites:** [[Ohm's Law]] [[Kirchoff's Voltage Law (KVL)]] [[Kirchoff's Current Law (KCL)]][[Continuity Laws]] [[DC Steady-State Behavior]] [[Time Constant]]
 
 ---
 

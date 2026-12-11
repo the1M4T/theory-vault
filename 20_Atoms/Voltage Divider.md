@@ -8,7 +8,7 @@ created: 2026-12-10
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> It tells us how much voltage drops across two given resistors in series. 
+> It tells us how much **voltage** drops across two given resistors in series. 
 
 
 ---

@@ -8,7 +8,7 @@ created: 2026-12-10
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> Given a fixed pipe constriction (Resistance), higher water pressure (Voltage) results in more water flow (Current)
+> Given a **fixed** pipe constriction (Resistance), higher water pressure (Voltage) results in more water flow (Current)
 
 ---
 
