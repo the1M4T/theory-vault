@@ -15,7 +15,7 @@ created: 2026-12-10
 
 ## 1. Formal Statement
 
-> [!info] Theorem / Definition
+> [!info] Theorem
 > 
 > $$
 > V_{out} = V_{in} \cdot \frac{R_{2}}{R_{1}+R_{2}}
