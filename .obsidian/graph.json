@@ -5,55 +5,55 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
+  "collapse-color-groups": false,
   "colorGroups": [
     {
       "query": "[type:moc]",
       "color": {
         "a": 1,
-        "rgb": 11833087
+        "rgb": 14239471
       }
     },
     {
       "query": "[type:definition]",
       "color": {
         "a": 1,
-        "rgb": 6402031
+        "rgb": 959999
       }
     },
     {
       "query": "[type:law]",
       "color": {
         "a": 1,
-        "rgb": 15755882
+        "rgb": 16726876
       }
     },
     {
       "query": "[type:theorem]",
       "color": {
         "a": 1,
-        "rgb": 16106818
+        "rgb": 16764928
       }
     },
     {
       "query": "[type:model]",
       "color": {
         "a": 1,
-        "rgb": 4114882
+        "rgb": 61656
       }
     },
     {
       "query": "[type:method]",
       "color": {
         "a": 1,
-        "rgb": 6280077
+        "rgb": 2286944
       }
     },
     {
       "query": "[type:phenomenon]",
       "color": {
         "a": 1,
-        "rgb": 16093762
+        "rgb": 16742912
       }
     }
   ],
