@@ -1,6 +1,6 @@
 ---
 type: law
-status: draft
+status: complete
 domain:
   - "[[MOC - Circuit Analysis]]"
 created: 2026-12-10
@@ -8,46 +8,33 @@ created: 2026-12-10
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
+> Given a fixed pipe constriction (Resistance), higher water pressure (Voltage) results in more water flow (Current)
 
 ---
 
 ## 1. Formal Statement
 
-> [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> [!info] Ohm's Law
+> 
+> $$
+> V = I \cdot R
+> $$
 
-**Core Mechanism:** What is the key idea that makes this work?
-
----
-
-## 2. Graph Dependencies
-* **Prerequisites:**
-* **Consequences:**
-* **Generalizes / Special case of:**
+**Core Mechanism:** Current is directly proportional to the voltage, given constant resistance
 
 ---
 
-## 3. Derivation
-
-> [!example] Derivation
-> Step-by-step algebraic or physical derivation of the formula.
-
----
-
-## 4. Proof Sketch
-1. Step 1:
-2. Step 2:
-3. Step 3:
-
----
-
-## 5. Traps & Edge Cases
+## 2. Traps & Edge Cases
 
 > [!warning] Watch the assumptions!
-> What breaks when a key assumption is dropped? Give the simplest counterexample.
+>1. It's true just for linear conductors.
+> ${}R = \frac{V}{I}{}$ still holds true, but resistance can change due to temperature change (Joule effect), very high frequencies, nano-scale, superconductivity, etc.
+> 2. Passive Sign Convention: if the current leaves through the ${}+{}$ terminal, Voltage is negative. Negative voltage and negative current give us positive power (usage)
 
 ---
 
-## 6. Active Recall
+## 3. Active Recall
 #flashcards/circuits
+If you can compute $R = V/I$ at an operating point of a device (like a diode or heated filament), does that mean it obeys Ohm's Law? :: No — Ohm's Law requires $R$ to be constant (independent of $V$ and $I$, giving a linear $I$–$V$ curve through the origin); $R = V/I$ is just the static resistance at that single point.
+
+Under what sign convention does $V = +IR$ hold, and when does it become $V = -IR$? :: Under the **passive sign convention**, $V = +IR$ when current $I$ enters the $+$ voltage terminal; if $I$ enters the $-$ terminal (leaves $+$), then $V = -IR$.
