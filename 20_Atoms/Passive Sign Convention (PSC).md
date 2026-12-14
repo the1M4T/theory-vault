@@ -42,7 +42,6 @@ created: 2026-12-14
 > - A simple arrow in a circuit doesn't behave like PSC. It's just ${}V_{head}-V_{tail}{}$
 
 
-
 ---
 
 ## 3. Active Recall

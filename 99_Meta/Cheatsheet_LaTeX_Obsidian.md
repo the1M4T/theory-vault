@@ -32,3 +32,7 @@
 2. Implied by:=<
 3. If and only if: \iff
 
+- **Infinity Sign**
+1. Latex: \infty
+2. Latex Suite: ooo
+
