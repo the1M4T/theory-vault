@@ -39,6 +39,7 @@ created: 2026-12-14
 
 > [!warning] Watch the assumptions!
 > - Watch out for pre-assigned directions - they do not change when current changes its direction. When a coil is discharged, but it had ${}i_{L}{}$ pointing opposite, then voltage could be negative in steady state ${}t_{(ooo)}{}$
+> - A simple arrow in a circuit doesn't behave like PSC. It's just ${}V_{head}-V_{tail}{}$
 
 
 
