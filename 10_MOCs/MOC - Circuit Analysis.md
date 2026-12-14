@@ -9,6 +9,7 @@ How does **the current** flow?
 
 ## Core Pillars & Intuitions
 #### Resistive Networks & Basics
+- [[Passive Sign Convention (PSC)]]
 - [[Ohm's Law]]
 - [[Kirchoff's Voltage Law (KVL)]]
 - [[Kirchoff's Current Law (KCL)]]
