@@ -23,8 +23,12 @@ created: 2026-12-10
 **Core Mechanism:** Current is directly proportional to the voltage, given constant resistance
 
 ---
+## 2. Graph Dependencies
+* **Prerequisites:** [[Passive Sign Convention (PSC)]]
 
-## 2. Traps & Edge Cases
+---
+
+## 3. Traps & Edge Cases
 
 > [!warning] Watch the assumptions!
 >1. It's true just for linear conductors.
@@ -33,7 +37,7 @@ created: 2026-12-10
 
 ---
 
-## 3. Active Recall
+## 4. Active Recall
 #flashcards/circuits
 If you can compute $R = V/I$ at an operating point of a device (like a diode or heated filament), does that mean it obeys Ohm's Law? :: No — Ohm's Law requires $R$ to be constant (independent of $V$ and $I$, giving a linear $I$–$V$ curve through the origin); $R = V/I$ is just the static resistance at that single point.
 

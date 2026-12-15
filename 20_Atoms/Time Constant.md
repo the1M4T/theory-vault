@@ -42,9 +42,9 @@ created: 2026-12-11
 ## 3. Derivation
 
 > [!example] 1 - RC Circuit 
-> 1. Apply KVL:
+> 1. Apply KCL at the node between R and C:
 > $$
-> v_{L}(t) + v_{R}(t)=0
+> i_{C}(t)+i_{R}(t)=0
 > $$
 > 2. Substitute the element constitutive relations:
 > $$

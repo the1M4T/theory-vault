@@ -45,7 +45,7 @@ Graph View filters out meta/tooling folders (`-path:copilot -path:99_Meta`) so o
    - *Derivation / Proof Sketch* — include for `theorem`s (and meaningful dimensional/unit derivations); delete empty sections on pure `definition`s/`law`s and renumber headings (`Ctrl+Shift+X`)
    - *Traps & Edge Cases* — written by me for me, capturing assumptions that break and mistakes you want to avoid
 1. **Active Recall (`#flashcards/<domain>`):** Spaced Repetition automatically builds subject decks from `#flashcards/<domain>` tags using `Question :: Answer` cards. Cards focus on assumptions, edge cases, and mechanisms—not trivial recall.
-2. **AI collaboration rule:** AI acts as a **reviewer and examiner**, never a ghostwriter. Core notes and traps are written by me; AI reviews drafts for blind spots and drafts Active Recall flashcards once it's asked.
+2. **AI collaboration rule:** AI acts as a **reviewer and examiner**, never a ghostwriter. Core notes and traps are written by me; AI reviews drafts for blind spots and drafts Active Recall flashcards if asked.
 3. **Review & sync:** Review due flashcards in Spaced Repetition, flip `status: draft` → `complete` when solid, and sync to GitHub (`Ctrl+Shift+S`).
 
 ---

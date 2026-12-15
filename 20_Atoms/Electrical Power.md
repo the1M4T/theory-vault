@@ -22,7 +22,7 @@ created: 2026-12-11
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:** [[Ohm's Law]]
+* **Prerequisites:** [[Ohm's Law]] [[Passive Sign Convention (PSC)]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 
