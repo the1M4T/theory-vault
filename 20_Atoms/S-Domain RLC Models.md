@@ -19,17 +19,29 @@ created: 2026-12-17
 > $$
 > U_{R}(s) = R \cdot I_{R}(s)
 > $$
+> 
+> $$
+> Z_{R}(s) = R
+> $$
  
 > [!info] L - Inductor
 > 
 > $$
 > U_{L}(s) = sL \cdot I_{L}(s) - L \cdot i_{L}(0^-)
 > $$
+> 
+> $$
+> Z_{L}(s) = sL
+> $$
 
 > [!info] C - Capacitor
 > 
 > $$
 > U_{C}(s) = \frac{1}{sC} \cdot I_{C}(s) + \frac{u_{C}(0^-)}{s}
+> $$
+> 
+> $$
+> Z_{C}(s)=\frac{1}{SC}
 > $$
 
 **Core Mechanism:** What is the key idea that makes this work?

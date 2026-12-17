@@ -27,6 +27,10 @@ How does **the current** flow?
 - [[Inverse Laplace & Partial Fractions]]
 - [[S-Domain Circuit Analysis]]
 
+#### AC Steady-State (Phasors)
+- [[Complex Impedance]]
+- [[Phasor Analysis]]
+
 ## Concept Index
 ```dataview
 TABLE type AS "Type", status AS "Status"
