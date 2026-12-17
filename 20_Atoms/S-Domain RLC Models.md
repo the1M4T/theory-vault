@@ -2,7 +2,7 @@
 type: model
 status: draft
 domain:
-  - "[[MOC - Domain Name]]"
+  - "[[MOC - Circuit Analysis]]"
 created: 2026-12-17
 ---
 
@@ -14,8 +14,23 @@ created: 2026-12-17
 
 ## 1. Formal Statement
 
-> [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> [!info] R - Resistor
+> 
+> $$
+> U_{R}(s) = R \cdot I_{R}(s)
+> $$
+ 
+> [!info] L - Inductor
+> 
+> $$
+> U_{L}(s) = sL \cdot I_{L}(s) - L \cdot i_{L}(0^-)
+> $$
+
+> [!info] C - Capacitor
+> 
+> $$
+> U_{C}(s) = \frac{1}{sC} \cdot I_{C}(s) + \frac{u_{C}(0^-)}{s}
+> $$
 
 **Core Mechanism:** What is the key idea that makes this work?
 
