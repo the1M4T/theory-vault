@@ -21,7 +21,8 @@ How does **the current** flow?
 - [[Time Constant]]
 - [[First-Order RC Transient Response]]
 
-
+#### **S-Domain (Laplace) Analysis**
+- [[S-Domain Circuit Analysis]]
 
 ## Concept Index
 ```dataview
