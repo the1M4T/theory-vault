@@ -3,7 +3,7 @@ type: moc
 field: Mathematics
 created: 2026-12-17
 ---
-
+[[Laplace Transform]]
 
 ## Big Picture
 What is the one fundamental question this domain answers?

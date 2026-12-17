@@ -22,7 +22,7 @@ created: 2026-12-16
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:**
+* **Prerequisites:** [[S-Domain RLC Models]] [[Inverse Laplace & Partial Fractions]] [[Kirchoff's Voltage Law (KVL)]] [[Kirchoff's Current Law (KCL)]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 
