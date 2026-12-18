@@ -42,4 +42,9 @@
 3. Curly braces: \ { and \ }
 4. Calligraphic Letters: \mathcal{x}
 
+- **Integrals** & Bounds
+1. Indefinite integral ${}\int  \, dx{}$: int + Tab
+2. General definite integral ${}\int_{0}^{1}  \, dx{}$: dint
+3. Unilateral Laplace Transform ${}\int_{0}^{\infty}  \, dx{}$: oinf
+4. Convolution & Fourier Transform ${}\int_{-\infty}^{\infty}  \, dx{}$: infi
 
