@@ -16,7 +16,7 @@
 - **Multiplication**
 1. \cdot
 
-- **Sum sign**
+- **Summation sign**
 1. \sum_{bottom}^{top}
 
 - **Doesn't equal sign**
