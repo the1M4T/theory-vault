@@ -9,7 +9,10 @@ created: 2026-12-17
 What is the one fundamental question this domain answers?
 
 ## Core Pillars & Intuitions
-*
+#### Series & Complex Exponentials
+- [[Power Series]]
+- [[Taylor Series]]
+- [[Euler's Formula]]
 
 ## Concept Index
 ```dataview

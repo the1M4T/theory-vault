@@ -9,21 +9,30 @@ created: 2026-12-17
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
+> Insanely powerful tool. It is a **translator** that takes messy differential equations and integrals from the **time domain** ${}(t){}$ and turns them into ordinary **algebra** in a new **complex variable domain** ${}(s){}$
 
 ---
 
 ## 1. Formal Statement
 
-> [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> [!info] Laplace Transform
+> 
+> $$
+> F(s) = \mathcal{L} \{f(t)\}=\int_{0}^{\infty} f(t)e^{-st} \, dt 
+> $$
 
-**Core Mechanism:** What is the key idea that makes this work?
+**Core Mechanism:** For a **signal** (function of time) that starts at ${}t=0{}$ 
+
+> [!info] Complex number
+> 
+> $$
+> F(s) = \mathcal{L} \{f(t)\}=\int_{0}^{\infty} f(t)e^{-st} \, dt 
+> $$
 
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:**
+* **Prerequisites:** [[Euler's Formula]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 

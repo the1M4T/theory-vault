@@ -22,7 +22,7 @@ created: 2026-12-18
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:** [[LTI Systems]] [[Convolution]]
+* **Prerequisites:** [[LTI Systems]] [[Convolution]] [[Euler's Formula]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 

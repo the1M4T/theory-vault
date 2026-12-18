@@ -22,7 +22,7 @@ created: 2026-12-17
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:** [[LTI Systems]] [[Kirchoff's Voltage Law (KVL)]] [[Kirchoff's Current Law (KCL)]] [[Complex Impedance]]
+* **Prerequisites:** [[LTI Systems]] [[Kirchoff's Voltage Law (KVL)]] [[Kirchoff's Current Law (KCL)]] [[Complex Impedance]] [[Euler's Formula]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 
