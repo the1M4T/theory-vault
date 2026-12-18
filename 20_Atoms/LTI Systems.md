@@ -8,14 +8,18 @@ created: 2026-12-17
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
+>It's a system that **scales and adds predictably (Linear)** and **behaves the same way regardless of when you use it (Time-Invariant)**. True LTI systems don't exist in the physical world, because extreme conditions and aging eventually break those rules. Still, engineers design systems to stay as close to LTI as possible—because that lets us break complex signals into simple pieces and solve them with clean math.
 
 ---
 
 ## 1. Formal Statement
 
 > [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> 
+> $$
+> 2x^2 
+> $$
+ 
 
 **Core Mechanism:** What is the key idea that makes this work?
 

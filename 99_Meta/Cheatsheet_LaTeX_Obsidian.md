@@ -36,3 +36,10 @@
 1. Latex: \infty
 2. Latex Suite: ooo
 
+- **Signals**
+1. Laplace: LL
+2. System Operator: HH
+3. Curly braces: \ { and \ }
+4. Calligraphic Letters: \mathcal{x}
+
+

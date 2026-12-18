@@ -5,7 +5,7 @@ created: 2026-12-17
 #### LTI Systems & Time Domain
 - [[LTI Systems]]
 - [[Convolution]]
-
+- [[Eigenfunctions of LTI Systems]]
 #### Transform-Domain Analysis
 - [[Transfer Function]]
 
