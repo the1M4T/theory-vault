@@ -72,7 +72,7 @@ created: 2026-12-17
 ## 5. Traps & Edge Cases
 
 > [!warning] Watch the assumptions!
-> What breaks when a key assumption is dropped? Give the simplest counterexample.
+> - Arrows parallel to passive RLC components point toward the voltage drop, whereas arrows inside voltage source's symbol point toward voltage increase (or drop, if the source's value is negative)
 
 ---
 
