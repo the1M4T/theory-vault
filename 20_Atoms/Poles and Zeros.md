@@ -1,0 +1,40 @@
+---
+type: definition
+status: draft
+domain:
+  - "[[MOC - Signals & Systems]]"
+created: 2026-12-26
+---
+
+
+> [!abstract] Feynman Intuition (ELIF)
+> 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
+
+---
+
+## 1. Formal Statement
+
+> [!info] Theorem / Definition
+> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+
+**Core Mechanism:** What is the key idea that makes this work?
+
+---
+
+## 2. Graph Dependencies
+* **Prerequisites:** [[Transfer Function]], [[Laplace Transform]]
+* **Consequences:**
+* **Generalizes / Special case of:**
+
+---
+
+## 3. Traps & Edge Cases
+
+> [!warning] Watch the assumptions!
+> What breaks when a key assumption is dropped? Give the simplest counterexample.
+
+---
+
+## 4. Active Recall
+#flashcards/signals
+<!-- Add cards using: Question :: Answer -->

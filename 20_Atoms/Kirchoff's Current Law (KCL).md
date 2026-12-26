@@ -45,7 +45,7 @@ created: 2026-12-11
 ## 5. Traps & Edge Cases
 
 > [!warning] Watch the assumptions!
-> What breaks when a key assumption is dropped? Give the simplest counterexample.
+> - When building the matrix equation ${}Ax = y{}$, we only use ${}N-1{}$ *KCL* equations, because every current leaves one node and enters another, so all ${}N{}$ equations just sum to 0 and adding the last row would make the matrix singular ${}\det A = 0{}$
 
 ---
 

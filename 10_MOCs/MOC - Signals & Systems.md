@@ -2,18 +2,23 @@
 type: moc
 created: 2026-12-17
 ---
-#### LTI Systems & Time Domain
-- [[LTI Systems]]
-- [[Convolution]]
-- [[Eigenfunctions of LTI Systems]]
-#### Transform-Domain Analysis
-- [[Transfer Function]]
+
 
 ## Big Picture
 What is the one fundamental question this domain answers?
 
 ## Core Pillars & Intuitions
-*
+#### LTI Systems & Time Domain
+- [[System Properties]]
+- [[LTI Systems]]
+- [[Convolution]]
+- [[Eigenfunctions of LTI Systems]]
+#### Transform-Domain Analysis
+- [[Transfer Function]]
+- [[Poles and Zeros]]
+#### Frequency Response & Filters
+- [[Frequency Response]]
+- [[Filter Approximations]]
 
 ## Concept Index
 ```dataview
