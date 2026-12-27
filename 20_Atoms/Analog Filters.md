@@ -1,6 +1,6 @@
 ---
 type: model
-status: draft
+status: in progress
 domain:
   - "[[MOC - Signals & Systems]]"
 created: 2026-12-26
