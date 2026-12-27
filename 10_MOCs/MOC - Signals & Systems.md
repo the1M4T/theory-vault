@@ -28,3 +28,13 @@ FROM "20_Atoms"
 WHERE contains(domain, this.file.link)
 SORT type ASC, file.name ASC
 ```
+
+## Resources
+```dataview
+TABLE WITHOUT ID file.link AS "Atom", L.text AS "Resource"
+FROM "20_Atoms"
+WHERE contains(domain, this.file.link)
+FLATTEN file.lists AS L
+WHERE contains(L.text, "](http")
+SORT file.name ASC
+```

@@ -10,6 +10,9 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 > [!abstract] Feynman Intuition (ELIF)
 > 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
 
+**Resources**
+<!-- - [Title](https://...) -->
+
 ---
 
 ## 1. Formal Statement
