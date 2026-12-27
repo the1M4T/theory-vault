@@ -25,9 +25,9 @@ created: 2026-12-26
 > - **APF**: All-Pass (passes all frequencies equally)
 
 > [!info] By Approximation / Topology (How they transition)
-> - **Butterworth**: Maximally flat magnitude response in the passband and a monotonic roll-off (${}-20n \quad dB /decade{}$). Prioritizes amplitude accuracy over the sharpest possible transition.
+> - **Butterworth**: Maximally flat magnitude response in the passband and a monotonic roll-off ($-20n\ \text{dB/decade}$). Prioritizes amplitude accuracy over the sharpest possible transition.
 > 
-> - **Chebyshev (Type I)**: Achieves a steeper roll-off than a Butterworth by allowing rquiriplle in the passband. The pase response is noticeably nonlinear near the cutoff. 
+> - **Chebyshev (Type I)**: Achieves a steeper roll-off than a Butterworth by allowing equiripple in the passband. The phase response is noticeably nonlinear near the cutoff. 
 > 
 > - **Inverse Chebyshev (Type II)**: Flat in the passband, with ripple pushed into the stopband. Sharper transition than Butterworth while preserving passband flatness, more complex circuit.
 > 
