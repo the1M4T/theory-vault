@@ -20,7 +20,7 @@ created: 2026-12-27
 > [!info] Theorem / Definition
 > 
 > $$
-> I_{target}=I \cdot \frac{R_{other}}{R_{target}+R_{other}} = I \cdot \frac{R_{total}}{R_{target}}
+> I_{target}=I \cdot \frac{R_{other}}{R_{target}+R_{other}} = I \cdot \frac{R_{eq}}{R_{target}}
 > $$
 
 **Core Mechanism:** What is the key idea that makes this work?
@@ -37,14 +37,35 @@ created: 2026-12-27
 ## 3. Derivation
 
 > [!example] Derivation
-> Step-by-step algebraic or physical derivation of the formula.
+> 
+> $$
+> \frac{1}{R_{eq}} = \frac{1}{R_{target}}+\frac{1}{R_{other}} \tag{1}
+> $$
+> 
+> $$
+> \frac{1}{R_{eq}}=\frac{R_{other}+R_{target}}{R_{target} \cdot R_{other}}
+> $$
+> 
+> $$
+> R_{eq}=\frac{R_{target}\cdot R_{other}}{R_{target}+R_{other}}
+> $$
+> 
+> $$
+> V = I_{total} \cdot R_{eq} \tag{2}
+> $$
+> 
+> $$
+> I_{target}=\frac{V}{R_{target}} \tag{3}
+> $$
+
+
 
 ---
 
 ## 4. Proof Sketch
-1. Step 1:
-2. Step 2:
-3. Step 3:
+1. Step 1: Equivalent Resistance of paralell resistors
+2. Step 2: Ohm's Law for Voltage
+3. Step 3: Ohm's Law for Target Current
 
 ---
 
