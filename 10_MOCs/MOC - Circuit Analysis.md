@@ -17,6 +17,7 @@ How does **the current** flow?
 - [[Voltage Divider]]
 - [[Current Divider]]
 - [[Superposition Principle]]
+- [[Thevenin & Norton Equivalents]]
 #### Time-Domain Transients 
 - [[RLC Elements]]
 - [[Continuity Laws]]
@@ -33,6 +34,7 @@ How does **the current** flow?
 #### AC Steady-State (Phasors)
 - [[Complex Impedance]]
 - [[Phasor Analysis]]
+- [[Maximum Power Transfer]]
 
 ## Concept Index
 ```dataview
