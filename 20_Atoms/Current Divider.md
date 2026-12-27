@@ -23,7 +23,7 @@ created: 2026-12-27
 > I_{target}=I \cdot \frac{R_{other}}{R_{target}+R_{other}} = I \cdot \frac{R_{eq}}{R_{target}}
 > $$
 
-**Core Mechanism:** What is the key idea that makes this work?
+**Core Mechanism:** We measure how much current is "stopped" by the other resistor, meaning it flows through our target.
 
 ---
 
@@ -65,7 +65,7 @@ created: 2026-12-27
 ## 4. Proof Sketch
 1. Step 1: Equivalent Resistance of paralell resistors
 2. Step 2: Ohm's Law for Voltage
-3. Step 3: Ohm's Law for Target Current
+3. Step 3: Ohm's Law for Target Current 
 
 ---
 
