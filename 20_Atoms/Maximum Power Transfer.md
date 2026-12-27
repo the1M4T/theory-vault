@@ -1,6 +1,6 @@
 ---
 type: theorem
-status: draft
+status: in progress
 domain:
   - "[[MOC - Circuit Analysis]]"
 created: 2026-12-27
@@ -8,7 +8,7 @@ created: 2026-12-27
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
+> To have a maximum power output, we need a source with equal resistance as the powered device (**DC -> Resistance Matching**) and flipped sign of the imaginary part – reactance (**AC -> Conjugate Matching**)
 
 **Resources**
 <!-- - [Title](https://...) -->
