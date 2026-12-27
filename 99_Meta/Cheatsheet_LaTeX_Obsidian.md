@@ -48,3 +48,8 @@
 3. Unilateral Laplace Transform ${}\int_{0}^{\infty}  \, dx{}$: oinf
 4. Convolution & Fourier Transform ${}\int_{-\infty}^{\infty}  \, dx{}$: infi
 
+- **Roots**
+1. Square root: sq
+2. N-th root: digit + rt
+
+

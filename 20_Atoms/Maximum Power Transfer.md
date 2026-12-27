@@ -22,7 +22,7 @@ created: 2026-12-27
 > $$
 > R_{L}=R_{S}
 > $$
-> Power:
+> Maximum Power:
 > $$
 > P_{max}=\frac{V^{2}_{S}}{4R_{S}}
 > $$
@@ -31,6 +31,23 @@ created: 2026-12-27
 - ${}R_{S}{}$ – **Source Resistance**: The equivalent internal resistance of the power supply (often written as ${}R_{th}{}$)
 - **Core mechanism**: High ${}R_{L}{}$ starves current, low ${}R_{L}{}$ drops voltage across the source, and matching them maximizes their product
 
+> [!info] AC
+> Condition:
+> $$
+> Z_{L}=Z^{*}_{th}=R_{th}-jX_{th}
+> $$
+> Maximum Power in terms of RMS voltage:
+> $$
+> P_{max}=\frac{|V_{th, rms}|^2}{4R_{th}}
+> $$
+> Maximum Power in terms of peak voltage (amplitude):
+> $$
+> P_{max}=\frac{V^2_{m}}{8R_{th}}
+> $$
+
+- ${}|V_{th,rms}|{}$ or ${}E_{sk}{}$ – root mean square (RMS) value of the Thevenin open-circuit voltage
+- ${}V_{m}{}$ – peak value (amplitude) of the Thevenin source voltage
+- **Core mechanism**: ${}V_{rms}=\frac{V_{m}}{\sqrt{ 2 }}{}$
 ---
 
 ## 2. Graph Dependencies
@@ -57,7 +74,7 @@ created: 2026-12-27
 ## 5. Traps & Edge Cases
 
 > [!warning] Watch the assumptions!
-> What breaks when a key assumption is dropped? Give the simplest counterexample.
+> - Half of the total power is dissipated inside the source itself as heat (efficiency ${}\eta=50\%{}$)
 
 ---
 
