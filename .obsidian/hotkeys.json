@@ -130,5 +130,13 @@
       ],
       "key": "ArrowRight"
     }
+  ],
+  "obsidian-git:pull": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "P"
+    }
   ]
 }

@@ -12,10 +12,10 @@ created: 2026-12-26
 
 ---
 
-## 1. Formal Statement
+## 1. Types of Filters
 
-> [!info] 
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> [!info] By Frequency Response (What they do)
+> 
 
 **Core Mechanism:** What is the key idea that makes this work?
 
