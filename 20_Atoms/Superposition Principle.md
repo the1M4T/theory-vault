@@ -8,7 +8,7 @@ created: 2026-12-25
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> **The output is the sum of the responses to individual inputs.**
+> **The output is the sum of the responses to individual inputs**
 > So in electrical circuits, we pick one source, turn off the rest, measure its contribution, add it to the sum, pick another source and do the same thing.
 > - **Voltage Source** ${}\to{}$ **Wire**
 > - **Current Source** ${}\to{}$ **Break**

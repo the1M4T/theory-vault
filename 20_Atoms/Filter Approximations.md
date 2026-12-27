@@ -22,7 +22,7 @@ created: 2026-12-26
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:** [[Transfer Function]], [[Frequency Response]], [[Poles and Zeros]]
+* **Prerequisites:** [[Transfer Function]], [[Frequency Response]], [[Poles and Zeros]], [[Analog Filters]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 
