@@ -4,6 +4,7 @@ status: draft
 domain:
   - "[[MOC - Signals & Systems]]"
 created: 2026-12-26
+resource:
 ---
 
 
@@ -15,6 +16,13 @@ created: 2026-12-26
 ## 1. Types of Filters
 
 > [!info] By Frequency Response (What they do)
+> - **LPF**: Low-Pass (passes frequencies below cutoff)
+> - **HPF**: High-Pass (passes frequencies over cutoff)
+> - **BPF**: Band-Pass (passes a range of frequencies)
+> - **Notch**: Band-Stop (blocks a range of frequencies)
+> - **APF**: All-Pass (passes all frequencies equally)
+
+> [!info] By Approximation / Topology (How they transition)
 > 
 
 **Core Mechanism:** What is the key idea that makes this work?
