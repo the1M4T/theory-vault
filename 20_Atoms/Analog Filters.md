@@ -4,7 +4,7 @@ status: draft
 domain:
   - "[[MOC - Signals & Systems]]"
 created: 2026-12-26
-resource:
+resource: https://youtube.com/playlist?list=PLwjK_iyK4LLCQkfK92vdh3gAXoaOXXQDu&si=lbhmWgj9JfU7i2O2
 ---
 
 
