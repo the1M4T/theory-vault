@@ -1,6 +1,6 @@
 ---
 type: definition
-status: draft
+status: in progress
 domain:
   - "[[MOC - Circuit Analysis]]"
 created: 2026-12-11

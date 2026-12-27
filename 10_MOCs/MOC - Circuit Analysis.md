@@ -20,7 +20,7 @@ How does **the current** flow?
 - [[Continuity Laws]]
 - [[DC Steady-State Behavior]]
 - [[Time Constant]]
-- [[First-Order RC Transient Response]]
+- [[First-Order Transient Response]]
 
 #### **S-Domain (Laplace) Analysis**
 - [[Laplace Transform]]
