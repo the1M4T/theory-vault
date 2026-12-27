@@ -1,6 +1,6 @@
 ---
 type: theorem
-status: draft
+status: in progress
 domain:
   - "[[MOC - Circuit Analysis]]"
 created: 2026-12-27
@@ -8,7 +8,7 @@ created: 2026-12-27
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
+> Tells us how much **current** flows through the branches of two paralell resistors.
 
 **Resources**
 <!-- - [Title](https://...) -->
@@ -18,7 +18,10 @@ created: 2026-12-27
 ## 1. Formal Statement
 
 > [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> 
+> $$
+> I_{target}=I \cdot \frac{R_{other}}{R_{target}+R_{other}} = I \cdot \frac{R_{total}}{R_{target}}
+> $$
 
 **Core Mechanism:** What is the key idea that makes this work?
 
