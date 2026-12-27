@@ -17,10 +17,19 @@ created: 2026-12-27
 
 ## 1. Formal Statement
 
-> [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> [!info] DC
+> Condition:
+> $$
+> R_{L}=R_{S}
+> $$
+> Power:
+> $$
+> P_{max}=\frac{V^{2}_{S}}{4R_{S}}
+> $$
 
-**Core Mechanism:** What is the key idea that makes this work?
+- ${}R_{L}{}$ – **Load Resistance**: The resistance of the device drawing power from the circuit
+- ${}R_{S}{}$ – **Source Resistance**: The equivalent internal resistance of the power supply (often written as ${}R_{th}{}$)
+- **Core mechanism**: High ${}R_{L}{}$ starves current, low ${}R_{L}{}$ drops voltage across the source, and matching them maximizes their product
 
 ---
 
