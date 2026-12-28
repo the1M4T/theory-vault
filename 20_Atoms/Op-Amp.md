@@ -18,7 +18,7 @@ created: 2026-12-28
 
 ## 1. Formal Statement
 
-> [!info] Theorem / Definition
+> [!info] Op-Amp Equation
 > 
 > $$
 > V_{out}=A_{OL}(V_{+}-V_{-})
@@ -29,6 +29,17 @@ created: 2026-12-28
 - ${}V_{-}{}$ – **Inverting input voltage**: voltage at the ${}(-){}$ pin
 - ${}(V_{+}-V_{-}){}$ – **Differential input voltage**: often written as ${}V_{d}{}$ or ${}V_{id}{}$
 
+> [!info] Open-loop Comparator
+> 
+> $$
+> V_{out}=V_{sat} \cdot sgn(V_{+}-V_{-})
+> $$
+
+- ${}V_{sat}{}$ – **Saturation voltage**: the maximum positive or negative voltage the output can physically reach, set by the power supply rails – for an ideal op-amp, it equals the supply voltage itself
+-  ${}sgn{}$ – **Sign function**, which outputs:
+	- ${}+1{}$ if ${}V_{+}-V_{-}>0{}$ (so ${}V_{out}=+V_{sat}{}$)
+	- ${}-1{}$ if ${}V_{+}-V_{-}<0{}$ (so ${}V_{out}=-V_{sat}{}$)
+	- ${}0{}$ if ${}V_{+}-V_{-}=0{}$ (an unstable theoretical boundary)
 ---
 
 ## 2. Graph Dependencies
