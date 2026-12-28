@@ -1,14 +1,17 @@
 ---
-type: definition
+type: theorem
 status: draft
 domain:
   - "[[MOC - Circuit Analysis]]"
-created: 2026-12-17
+created: 2026-12-28
 ---
-	
+
 
 > [!abstract] Feynman Intuition (ELIF)
 > 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
+
+**Resources**
+<!-- - [Title](https://...) -->
 
 ---
 
@@ -22,7 +25,7 @@ created: 2026-12-17
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:** [[Ohm's Law]] [[Passive Sign Convention (PSC)]] [[S-Domain RLC Models]]
+* **Prerequisites:** [[Passive Sign Convention (PSC)]], [[Kirchoff's Voltage Law (KVL)]], [[Kirchoff's Current Law (KCL)]], [[Electrical Power]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 
@@ -50,5 +53,5 @@ created: 2026-12-17
 ---
 
 ## 6. Active Recall
-#flashcards/domain
+#flashcards/circuits
 <!-- Add cards using: Question :: Answer -->

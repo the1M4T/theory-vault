@@ -51,7 +51,7 @@ created: 2026-12-27
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:** [[Electrical Power]], [[Thevenin & Norton Equivalents]], [[Complex Impedance]], [[Phasor Analysis]]
+* **Prerequisites:** [[Electrical Power]], [[Thevenin & Norton Equivalents]], [[Complex Impedance & Admittance]], [[Phasor Analysis]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 
