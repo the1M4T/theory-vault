@@ -37,6 +37,9 @@ How does **the current** flow?
 - [[Phasor Analysis]]
 - [[Maximum Power Transfer]]
 
+#### Active Circuits & Op-Amps
+- [[Op-Amp]]
+
 ## Concept Index
 ```dataview
 TABLE type AS "Type", status AS "Status"
