@@ -14,13 +14,27 @@ created: 2026-12-10
 
 ## 1. Formal Statement
 
-> [!info] Ohm's Law
+> [!info] Resistance form of Ohm's law
 > 
 > $$
 > V = I \cdot R
 > $$
+> Power:
+> $$
+> P = I^2R=\frac{V^2}{R}
+> $$
 
 **Core Mechanism:** Current is directly proportional to the voltage, given constant resistance
+
+> [!info] Conductance form of Ohm's law
+> 
+> $$
+> I = G \cdot V
+> $$
+> Power:
+> $$
+> P = V^2G=\frac{I^2}{G}
+> $$
 
 ---
 ## 2. Graph Dependencies
