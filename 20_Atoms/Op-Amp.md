@@ -19,9 +19,15 @@ created: 2026-12-28
 ## 1. Formal Statement
 
 > [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> 
+> $$
+> V_{out}=A_{OL}(V_{+}-V_{-})
+> $$
 
-**Core Mechanism:** What is the key idea that makes this work?
+- ${}A_{OL}{}$ – **Open-loop voltage gain**: how many times the op-amp amplifies the input difference when there is no feedback loop; ${}\infty{}$ for an ideal op-amp
+- ${}V_{+}{}$ – **Non-inverting input voltage**: voltage at the ${}(+){}$ pin
+- ${}V_{-}{}$ – **Inverting input voltage**: voltage at the ${}(-){}$ pin
+- ${}(V_{+}-V_{-}){}$ – **Differential input voltage**: often written as ${}V_{d}{}$ or ${}V_{id}{}$
 
 ---
 
