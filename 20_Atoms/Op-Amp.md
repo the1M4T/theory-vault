@@ -39,7 +39,7 @@ created: 2026-12-28
 -  ${}sgn{}$ – **Sign function**, which outputs:
 	- ${}+1{}$ if ${}V_{+}-V_{-}>0{}$ (so ${}V_{out}=+V_{sat}{}$)
 	- ${}-1{}$ if ${}V_{+}-V_{-}<0{}$ (so ${}V_{out}=-V_{sat}{}$)
-	- ${}0{}$ if ${}V_{+}-V_{-}=0{}$ (an unstable theoretical boundary)
+	-  ${}0{}$ if ${}V_{+}-V_{-}=0{}$ (an unstable theoretical boundary)
 ---
 
 ## 2. Graph Dependencies
