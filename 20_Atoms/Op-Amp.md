@@ -50,10 +50,15 @@ created: 2026-12-28
 	- ${}-1{}$ if ${}V_{+}-V_{-}<0{}$ (so ${}V_{out}=-V_{sat}{}$)
 	-  ${}0{}$ if ${}V_{+}-V_{-}=0{}$ (an unstable theoretical boundary)
 
-> [!info] Full Ideal Op-Amp Model
+> [!info] Complete Ideal Op-Amp Model
 > 1. **Infinite open-loop gain** (${}A_{OL}=\infty{}$): even an infinitesimally small voltage difference between the inputs is enough to fully drive the output (with negative feedback it forces ${}V_{+}=V_{-}{}$)
 > 2. **Infinite input resistance/impedance** (${}R_{in}=\infty{}$): no current flows into or out of the inputs (${}I_{+}=I_{-}=0{}$)
-> 3. 
+> 3. **Zero output resistance/impedance** (${}R_{out}=0{}$): the output behaves like an ideal voltage source; the output voltage does not depend on the connected load
+> 4. **Infinite bandwidth** (${}BW = \infty{}$): it amplifies DC and signals of any arbitrarily high frequency equally well, with no phase shift
+> 5. **Infinite slew rate** (${}SR=\infty{}$): the output responds instantenously to step changes at the input
+> 6. **Zero input offset voltage** (${}V_{OS}=0{}$): when the voltages at both inputs are equal (${}V_{+}=V_{-}{}$) the output voltage is exactly ${}0V{}$
+> 7. **Infinite common-mode rejection ratio** (${}CMRR=\infty{}$): it amplifies only the difference (${}V_{+}-V_{-}{}$) and completely ignores any common-mode signal present at both inputs simultaneously
+> 8. **Zero internal noise and temperature drift**: it introduces no thermal or other noise, and its parameters do not depend on temperature or power supply variations (${}PSRR=0{}$)
 
 ---
 
