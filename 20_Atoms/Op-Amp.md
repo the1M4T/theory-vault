@@ -14,6 +14,10 @@ created: 2026-12-28
 > It has two inputs – **inverting ${}(-){}$** and **non-inverting** ${}(+){}$ – and one **output**. It takes the difference between the ${}+{}$ and ${}-{}$ input, multiplies it by a huge number (its **gain**), and pushes the result to the output, up to the limits of its power supply.
 > 
 > Left on its own, it's a wild horse – it amplifies way too much, so in practice, it's almost always wired with **negative feedback** (a portion of the output is routed back to the ${}-{}$ input). This keeps it in check and lets it do exactly what you tell it to using resistors or capacitors: amplify audio, filter noise, add voltages, or compare two signals.
+> 
+> **Golden rules of an ideal op-amp:**
+> > - ${}I_{+}=I_{-}=0{}$ (no input currents)
+> > - ${}V_{+}=V_{-}{}$ (virtual short between the inputs)
 
 
 **Resources**
@@ -46,7 +50,7 @@ created: 2026-12-28
 	- ${}-1{}$ if ${}V_{+}-V_{-}<0{}$ (so ${}V_{out}=-V_{sat}{}$)
 	-  ${}0{}$ if ${}V_{+}-V_{-}=0{}$ (an unstable theoretical boundary)
 
-> [!info] Ideal Op-Amp
+> [!info] Full Ideal Op-Amp Model
 > 1. **Infinite open-loop gain** (${}A_{OL}=\infty{}$): even an infinitesimally small voltage difference between the inputs is enough to fully drive the output (with negative feedback it forces ${}V_{+}=V_{-}{}$)
 > 2. **Infinite input resistance/impedance** (${}R_{in}=\infty{}$): no current flows into or out of the inputs (${}I_{+}=I_{-}=0{}$)
 > 3. 
