@@ -22,19 +22,19 @@ created: 2027-01-01
 ## 1. Formal Statement
 
 > [!info]  Core Frame & Rate Mechanics 
-> - **Fixed frame period: ${}125 \micro s{}$** (8,000 frames/s) across all hierarchy levels – locked to the 8 kHz PCM voice sampling clock
+> - **Fixed frame period: $125\ \mu\text{s}$** (8,000 frames/s) across all hierarchy levels – locked to the 8 kHz PCM voice sampling clock
 > - **Base SDH STM-1 frame**: ${}9{}$ rows ${}\times 270{}$ columns ${}=2,430$ bytes, giving: 
 > $$
-> 2430 \times 8 \times 8000 = 155.52 Mbps
+> 2430 \times 8 \times 8000 = 155.52\ \text{Mbps}
 > $$
-> - **Scaling rule:** row count (9) and frame duration (${}125 \micro s{}$) stay constant; column count scales with the multiplexing factor (${}9 \times 270N{}$ bytes in SDH STM-N, or ${}9 \times 90N{}$ bytes in SONET STS-N)
+> - **Scaling rule:** row count (9) and frame duration ($125\ \mu\text{s}$) stay constant; column count scales with the multiplexing factor ($9 \times 270N$ bytes in SDH STM-N, or $9 \times 90N$ bytes in SONET STS-N)
 
 **Core Mechanism:** What is the key idea that makes this work?
 
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:**
+* **Prerequisites:** [[Multiplexing]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 

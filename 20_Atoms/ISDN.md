@@ -29,7 +29,7 @@ created: 2027-01-01
 ---
 
 ## 2. Graph Dependencies
-* **Prerequisites:**
+* **Prerequisites:** [[Multiplexing]]
 * **Consequences:**
 * **Generalizes / Special case of:**
 

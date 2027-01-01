@@ -9,6 +9,7 @@ How to send nformation from one computer to another?
 
 ## Core Pillars & Intuitions
 #### Access & Legacy Networks
+- [[Multiplexing]]
 - [[ISDN]]
 #### Transport Layer
 - [[TCP]]

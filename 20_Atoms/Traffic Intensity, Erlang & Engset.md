@@ -1,6 +1,6 @@
 ---
 type: model
-status: draft
+status: in progress
 domain:
   - "[[MOC - Computer Networks]]"
 created: 2027-01-01
@@ -27,8 +27,6 @@ created: 2027-01-01
 > - **Erlang B (loss system, ${}B{}$)**: models a **blocked-calls-cleared** system with **infinite sources** and Poisson arrivals (no queue; blocked calls are lost). Used to compute blocking probability ${}E_{B}(A,N){}$ for ${}N{}$ trunks
 > - **Erlang C (delay/queuing system, ${}C{}$**: models a **blocked-calls-delayed** system with **infinite sources** and an unbounded queue (no calls are dropped; waiting time follows a queue distribution). Used in call centers and queuing-backed resource pools
 > - **Engset formula**: models a loss system with a **finite population of ${}S{}$ sources** (${}S{}$ finite rather than ${}\infty{}$). Because active sources cannot generate new calls while already in service, arrival rates decrease under heavy load – making Engset more accurate than Erlang B for small, dedicated subscriber groups (e.g. a smal PBX or niche radio net)
-
-**Core Mechanism:** What is the key idea that makes this work?
 
 ---
 
