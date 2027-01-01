@@ -9,7 +9,7 @@ created: 2026-12-28
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> Op-Amp is a small electronic circuit (usually an integrated circuit) whose main job is to **amplify the difference in voltage** between its two inputs
+> **Operational Amplifier** is a small electronic circuit (usually an integrated circuit) whose main job is to **amplify the difference in voltage** between its two inputs
 > 
 > It has two inputs – **inverting ${}(-){}$** and **non-inverting** ${}(+){}$ – and one **output**. It takes the difference between the ${}+{}$ and ${}-{}$ input, multiplies it by a huge number (its **gain**), and pushes the result to the output, up to the limits of its power supply.
 > 

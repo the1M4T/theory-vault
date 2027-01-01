@@ -8,7 +8,7 @@ created: 2026-12-30
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
+> **Transmission Control Protocol** is one of the core **transport-layer protocols** in the TCP/IP (and OSI) model. It's a **reliable, ordered, and error-free** data delivery between applications running on different devices across a network.
 
 **Resources**
 <!-- - [Title](https://...) -->
@@ -17,10 +17,17 @@ created: 2026-12-30
 
 ## 1. Formal Statement
 
-> [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> [!info] Key features of TCP
+> - **Connection-oriented**: before data transfer begins, the sender and receiver must formally establish a connection
+> - **Reliability**: every received chunk of data (segment) is acknowledged by the receiver (**ACK**). If a packet is long along the way, TCP automatically retransmits it
+> - **Ordered delivery**: because packets on an IP network can take different routes and arrive out of order, TCP numbers every byte (**Sequence Number**) and reassembles the message properly on the receiving end
+> - **Flow Control**: the sender doesn't overwhelm the receiver with data faster than it can process (managed via the **sliding window mechanism**)
+> - **Congestion Control**: the protocol detects network bottlenecks and slows down transmission to prevent the network from collapsing
 
-**Core Mechanism:** What is the key idea that makes this work?
+> [!info] How TCP Establishes a Connection (Three-way Handshake)
+> 1. **SYN (Synchronize)**: the client sends a packet requesting a connection and provides its initial sequence number
+> 2. **SYN-ACK (Synchronize-Acknowledge)**: the server responds, acknowledging the request and sending its own sequence number
+> 3. **ACK (Acknowledge)**: the client acknowledges the server's response, from this point the connection is active (ESTABLISHED) and data can flow
 
 ---
 
