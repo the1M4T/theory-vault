@@ -15,7 +15,7 @@ How to send nformation from one computer to another?
 - [[UDP]]
 #### Traffic Engineering & Quality
 - [[GoS, QoS & QoE]]
-- [[Erlang & Engset Models]]
+- [[Traffic Intensity, Erlang & Engset]]
 
 ## Concept Index
 ```dataview
