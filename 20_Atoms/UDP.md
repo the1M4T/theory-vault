@@ -19,10 +19,18 @@ created: 2026-12-30
 
 ## 1. Formal Statement
 
-> [!info] Theorem / Definition
-> Full, rigorous LaTeX statement with all quantifiers and assumptions.
+> [!info] Key Features of UDP
+> - **Connectionless**: there is no handshake before sending data, the sender simply attaches the destination IP and port and starts transmitting datagrams immediately
+> - **Best-effort delivery (Unreliable)**: UDP does not use acknowledgments (ACK), and it does not retransmit lost packets. If a datagram diappears along the way, it's gine unless the application itself handles it
+> - **No guaranteed ordering**: packets can take different routes across the IP network and arrive out of order. UDP does not number bytes or reassemble them
+> - **No flow or congestion control**: the sender transmits as fast as the application produces data, regardless of whether the receiver or network is congested
+> - **Minimal overhead**: a UDP header is only **8 bytes**, containing just four fields: Source Port, Destination Port, Length, and Checksum
 
-**Core Mechanism:** What is the key idea that makes this work?
+> [!info] How UDP Works (No Handshake)
+>1. **Sender packages data**: the application hands a chunk of data to the transport layer, which wraps it into a UDP datagram with an 8-byte header
+>2. **Immediate transmission**: the datagram is passed directly to the IP layer and sent out onto the network – no SYN, SYN-ACK, or ACK required
+>3. **Optional checksum verification**: upon arrival, the receiver can check the basic checksum for bit errors (If corrupted, the datagram is simply discarded) and pass the data up to the listening port
+
 
 ---
 
@@ -36,7 +44,7 @@ created: 2026-12-30
 ## 3. Traps & Edge Cases
 
 > [!warning] Watch the assumptions!
-> What breaks when a key assumption is dropped? Give the simplest counterexample.
+> - Modern protocols like **QUIC** / **HTTP/3** run on top of UDP, implementing their own custom reliability, encryption, and congestion control in user space to avoid TCP's head-of-line blocking and handshake latency
 
 ---
 

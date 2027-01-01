@@ -19,7 +19,7 @@ created: 2026-12-30
 
 ## 1. Formal Statement
 
-> [!info] Key features of TCP
+> [!info] Key Features of TCP
 > - **Connection-oriented**: before data transfer begins, the sender and receiver must formally establish a connection
 > - **Reliability**: every received chunk of data (segment) is acknowledged by the receiver (**ACK**). If a packet is long along the way, TCP automatically retransmits it
 > - **Ordered delivery**: because packets on an IP network can take different routes and arrive out of order, TCP numbers every byte (**Sequence Number**) and reassembles the message properly on the receiving end
@@ -43,7 +43,7 @@ created: 2026-12-30
 ## 3. Traps & Edge Cases
 
 > [!warning] Watch the assumptions!
-> - acknowledgments and retransmissions introduce extra latency and header data (a TCP header >20 bytes)
+> - Acknowledgments and retransmissions introduce extra latency and header data (a TCP header >20 bytes)
 
 ---
 
