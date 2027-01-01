@@ -8,7 +8,7 @@ created: 2026-12-30
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> **User Datagram Protocol** is the other core transport-layer protocol in the TCP/IP (and OSI) model. It's primary job is to deliver data **as quickly and with as little overhead as possible**, without bothering to verify whether it arrived intact or in order.
+> **UDP** (User Datagram Protocol) is the other core transport-layer protocol in the TCP/IP (and OSI) model created by David P. Reed at MIT in 1977. It's primary job is to deliver data **as quickly and with as little overhead as possible**, without bothering to verify whether it arrived intact or in order.
 > 
 > Used where **low latency and speed matter more than guaranteed delivery**: real-time video and voice calls (VoIP), online multiplayer gaming, live streaming, DNS lookups, DHCP, and NTP (time synchronization)
 

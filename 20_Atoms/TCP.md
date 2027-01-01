@@ -8,7 +8,7 @@ created: 2026-12-30
 
 
 > [!abstract] Feynman Intuition (ELIF)
-> **Transmission Control Protocol** is one of the core **transport-layer protocols** in the TCP/IP (and OSI) model. It's a **reliable, ordered, and error-free** data delivery between applications running on different devices across a network.
+> **TCP** (Transmission Control Protocol) is one of the core **transport-layer protocols** in the TCP/IP (and OSI) model created by Vint Cerf and Bob Kahn in 1974. It's a **reliable, ordered, and error-free** data delivery between applications running on different devices across a network.
 > 
 > Used where **data completness matters more than minimal latency**: web browsing (HTTP/HTTPS), file transfer (FTP), email (SMTP, IMAP), remote terminals (SSH)
 

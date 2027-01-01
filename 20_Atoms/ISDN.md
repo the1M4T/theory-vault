@@ -1,6 +1,6 @@
 ---
 type: model
-status: draft
+status: complete
 domain:
   - "[[MOC - Computer Networks]]"
 created: 2027-01-01
