@@ -4,6 +4,9 @@
       "#flashcards"
     ],
     "flashcardTagsToIgnore": [],
+    "flashcardFoldersToIgnore": [
+      "**/*.excalidraw.md"
+    ],
     "convertFoldersToDecks": false,
     "burySiblingCards": false,
     "flashcardCardOrder": "DueFirstRandom",
@@ -44,7 +47,6 @@
     "showStatusBar": true,
     "showCardStatusBarItem": true,
     "showNoteStatusBarItem": true,
-    "showUpdateAvailableStatusBarItem": true,
     "initiallyExpandAllSubdecksInTree": true,
     "showContextInCards": true,
     "showIntervalInReviewButtons": true,
@@ -78,9 +80,10 @@
     "showSchedulingDebugMessages": false,
     "showParserDebugMessages": false,
     "preferredDateFormatForNoteReviewQueue": "MMM DD YYYY",
-    "preferredLocale": "-"
+    "preferredLocale": "-",
+    "showUpdateAvailableStatusBarItem": true
   },
-  "buryDate": "2026-12-27",
+  "buryDate": "2027-01-01",
   "buryList": [],
   "historyDeck": null,
   "scheduleData": {
