@@ -20,8 +20,8 @@ created: 2027-01-01
 > [!info] Key Characteristics
 > - **Faster call setup and caller features**: no "blind dialing" like analog lines; digital signaling enables CLIP, supplementary services, and multiple concurrent sessions
 > - **Plane separation (user vs. control)**: 
-> > - **B channels**: user payload traver
-> > - **D channel**: control and signaling (e.g. DSS1 on the access side, SS7/ISUP in the core)
+> > - **B channels**: user payload traver – ${}64{}$ kb/s
+> > - **D channel**: control and signaling (e.g. DSS1 on the access side, SS7/ISUP in the core) – ${}16{}$ kb/s in **BRA** and ${}64{}$ kb/s in **PRA**
 > - **Two primary access rates:**
 > > - **BRA** – Basic Rate Access: ${}2B+D{}$ (${}144{}$ kb/s user payload, ${}192{}$ kb/s at the S/T interface)
 > > - **PRA** – Primary Rate Access: **E1** in Europe (${}30B+D{}$, ${}2048{}$ kb/s, HDB-3 line coding), **T1** in North America/Japan (${}23B+D{}$, ${}1544{}$ kb/s)
