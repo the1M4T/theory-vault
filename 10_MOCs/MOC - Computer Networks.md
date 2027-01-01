@@ -5,7 +5,7 @@ created: 2026-12-30
 
 
 ## Big Picture
-What is the one fundamental question this domain answers?
+How to send nformation from one computer to another?
 
 ## Core Pillars & Intuitions
 #### Access & Legacy Networks
@@ -13,6 +13,9 @@ What is the one fundamental question this domain answers?
 #### Transport Layer
 - [[TCP]]
 - [[UDP]]
+#### Traffic Engineering & Quality
+- [[GoS, QoS & QoE]]
+- [[Erlang & Engset Models]]
 
 ## Concept Index
 ```dataview
