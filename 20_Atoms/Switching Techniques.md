@@ -9,6 +9,11 @@ created: 2027-01-02
 
 > [!abstract] "Which output port does this data go to?"
 > **Switching techniques** define how a network allocates resources and forwards data from source to destination across intermediate nodes. They represent a fundamental trade-off between **deterministic QoS / low delay** (circuit switching) and **efficient bandwidth utilization for bursty traffic** (packet switching), with **cell switching (ATM)** acting as a fixed-size hybrid designed for hardware-speed switching and strict QoS
+> 
+> - Dedicated path, wasted bandwidth during silence, **CBR** -> **Circuit switching**
+> - Variable-length packets, independent routing, no QoS guarantees by default -> **Datagram packet switching (IP)**
+> - Variable-length packets, pre-established label-switched path -> **Virtual-circuit packet switching (MPLS / Frame Relay)**
+> - Fixed 53 B cells (5 B header + 48 B payload), hardware switching, connection-oriented QoS -> **Cell switching (ATM)**
 
 **Resources**
 <!-- - [Title](https://...) -->
