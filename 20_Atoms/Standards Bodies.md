@@ -1,6 +1,6 @@
 ---
 type: definition
-status: in progress
+status: complete
 domain:
   - "[[MOC - Computer Networks]]"
   - "[[MOC - Optical Communications]]"

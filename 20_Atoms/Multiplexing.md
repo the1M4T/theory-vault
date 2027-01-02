@@ -8,7 +8,7 @@ created: 2027-01-02
 ---
 
 
-> [!abstract] Feynman Intuition (ELIF)
+> [!abstract] "How do multiple flows share one wire?"
 > **Multiplexing** combines multiple independent signals over a single shared transmission medium to maximize link utilization. 
 > (When applied to sharing a medium among distributed users/stations, the corresponding techniques are called **multiple access**: FDMA, TDMA, CDMA, WDMA)
 > 

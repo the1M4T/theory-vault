@@ -10,6 +10,7 @@ How to send information from one computer to another?
 ## Core Pillars & Intuitions
 #### Access & Legacy Networks
 - [[Multiplexing]]
+- [[Switching Techniques]]
 - [[ISDN]]
 #### Transport Layer
 - [[TCP]]
