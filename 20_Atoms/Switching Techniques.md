@@ -14,6 +14,7 @@ created: 2027-01-02
 > - Variable-length packets, independent routing, no QoS guarantees by default -> **Datagram packet switching (IP)**
 > - Variable-length packets, pre-established label-switched path -> **Virtual-circuit packet switching (MPLS / Frame Relay)**
 > - Fixed 53 B cells (5 B header + 48 B payload), hardware switching, connection-oriented QoS -> **Cell switching (ATM)**
+> - Whole meesages and store-and-forward -> **Message switching**
 
 **Resources**
 - [Neso Academy – Switching Techniques in Computer Networks](https://www.youtube.com/watch?v=-HlJ4psu5aU)

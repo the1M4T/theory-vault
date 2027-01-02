@@ -11,7 +11,7 @@ created: 2027-01-02
 > 1–3 sentences without jargon. What does this concept actually do? What is the simplest physical, geometric, or computational analogy?
 
 **Resources**
- [Paolo Reyes – give me 22 minutes, you'll never struggle with networking again]([https://...](https://www.youtube.com/watch?v=ejzVUectnc4)) 
+- [Paolo Reyes – give me 22 minutes, you'll never struggle with networking again](https://www.youtube.com/watch?v=ejzVUectnc4)
  
 ---
 
