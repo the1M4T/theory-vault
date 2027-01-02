@@ -5,7 +5,7 @@ created: 2026-12-30
 
 
 ## Big Picture
-How to send nformation from one computer to another?
+How to send information from one computer to another?
 
 ## Core Pillars & Intuitions
 #### Access & Legacy Networks
@@ -17,6 +17,8 @@ How to send nformation from one computer to another?
 #### Traffic Engineering & Quality
 - [[GoS, QoS & QoE]]
 - [[Traffic Intensity, Erlang & Engset]]
+#### Standards & History
+- [[Standards Bodies]]
 
 ## Concept Index
 ```dataview
