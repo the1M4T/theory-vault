@@ -11,7 +11,7 @@ created: 2027-01-02
 > **Switching techniques** define how a network allocates resources and forwards data from source to destination across intermediate nodes. They represent a fundamental trade-off between **deterministic QoS / low delay** (circuit switching) and **efficient bandwidth utilization for bursty traffic** (packet switching), with **cell switching (ATM)** acting as a fixed-size hybrid designed for hardware-speed switching and strict QoS
 
 **Resources**
-<!-- - [Title](https://...) -->
+ [Neso Academy – Switching Techniques in Computer Networks]([https://...](https://www.youtube.com/watch?v=-HlJ4psu5aU)) 
 
 ---
 
