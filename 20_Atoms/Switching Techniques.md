@@ -16,7 +16,7 @@ created: 2027-01-02
 > - Fixed 53 B cells (5 B header + 48 B payload), hardware switching, connection-oriented QoS -> **Cell switching (ATM)**
 
 **Resources**
-<!-- - [Title](https://...) -->
+ [Neso Academy – Switching Techniques in Computer Networks]([https://...](https://www.youtube.com/watch?v=-HlJ4psu5aU)) 
 
 ---
 
