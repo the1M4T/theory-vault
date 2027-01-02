@@ -4,6 +4,7 @@ status: complete
 domain:
   - "[[MOC - Computer Networks]]"
   - "[[MOC - Optical Communications]]"
+  - "[[MOC - Digital Communications]]"
 created: 2027-01-02
 ---
 
