@@ -8,6 +8,8 @@ created: 2026-12-30
 How to send information from one computer to another?
 
 ## Core Pillars & Intuitions
+#### Architecture & Layering
+- [[OSI & TCP-IP]]
 #### Access & Legacy Networks
 - [[Multiplexing]]
 - [[Switching Techniques]]
