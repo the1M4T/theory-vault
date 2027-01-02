@@ -16,7 +16,7 @@ created: 2027-01-02
 > - Fixed 53 B cells (5 B header + 48 B payload), hardware switching, connection-oriented QoS -> **Cell switching (ATM)**
 
 **Resources**
- [Neso Academy – Switching Techniques in Computer Networks]([https://...](https://www.youtube.com/watch?v=-HlJ4psu5aU)) 
+- [Neso Academy – Switching Techniques in Computer Networks](https://www.youtube.com/watch?v=-HlJ4psu5aU)
 
 ---
 
@@ -28,6 +28,13 @@ created: 2027-01-02
 > - Connection-oriented
 > - Latency & jitter are very low, constant and predictable
 > - Examples: PSTN, ISDN, classical TDM (E1/T1), SDH/SONET
+
+> [!info] Message Switching
+> - Entire unsegmented message (variable length)
+> - Store-and-forward hop-by-hop using full destination address; buffered at each node without prior path setup 
+> - Connectionless
+> - Latency & jitter high and unbounded 
+> - Examples: Legacy telegraphy, early store-and-forward mail/telex networks
 
 > [!info] Packet Switching (Datagram)
 > - Variable-length packets (e.g. up to ${}1500 \text{B}{}$ in Ethernet)
@@ -45,8 +52,8 @@ created: 2027-01-02
 
 > [!info] Cell Switching (ATM - Asynchronous Transfer Mode)
 > - Fixed, small cells (exactly **53 B**):
->   > - **5 B header**: carries Virtual Path Identifier / Virtual Channer Identifier (VPI/VCI), payload type, cell loss priority, and header error control (HEC)
->   > - **48 B header**: user data (historically a compromise between the US proposal of 64 B and the European proposal of 32 B to limit packetization delay for voice)
+>   > - **5 B header**: carries Virtual Path Identifier / Virtual Channel Identifier (VPI/VCI), payload type, cell loss priority, and header error control (HEC)
+>   > - **48 B payload**: user data (historically a compromise between the US proposal of 64 B and the European proposal of 32 B to limit packetization delay for voice)
 > - **Two core benefits of a small, fixed cell size**:
 >   > 1. **Lower and predictable delay/jitter**: a short 53 B cell does not monopolize a link the way a 1500 B packet can, enabling tight **QoS** control for real-time voice and video
 >   > 2. **Hardware-speed switching**: fixed length and fixed header offsets let ASIC-based switches parse and forward cells directly in hardware rather than slower software lookups
